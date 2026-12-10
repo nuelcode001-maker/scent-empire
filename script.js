@@ -49,8 +49,7 @@ const perfumes = [
     category: "men",
     price: 190000,
     description: "Fresh, modern and elegant.",
-    image:
-      "https://www.yslbeauty.com/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-NGYSL-ILM-Library/default/dw6a7927e8/landing-pages/2025_LP/y-franchise-page/y-franchise-page-content-tile-3.webp?q=85&sfrm=jpg&sh=500&sm=cut&sw=500",
+    image: "https://fimgs.net/mdimg/perfume/375x500.50757.jpg",
   },
   {
     name: "Lattafa Khamrah",
